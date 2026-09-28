@@ -73,7 +73,7 @@ Currently working as an **AI Intern at Altimetrik**, where I work on LLM-powered
 Here are some projects I'm proud of:
 
 * **AI-Powered Interview Assessment Platform**  
-  Built LLM orchestration layer with knowledge graphs and evaluation workflows.
+  Built an LLM-based hiring tool that automates the entire hiring process with knowledge graphs and evaluation workflows.
   * **Key Features:** Candidate evaluation scoring, feedback generation, workflow automation, responsible AI guardrails.
   * **Tech Stack:** Python, FastAPI, AWS Bedrock, Neo4j, TypeScript, Next.js
 
