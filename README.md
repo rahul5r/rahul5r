@@ -2,7 +2,7 @@
 
 I'm a passionate **AI Engineer and Machine Learning Developer** specializing in **Generative AI, LLM applications, machine learning, and web development**. I love building practical AI systems that solve real-world problems, from RAG-based applications and AI agents to computer vision and intelligent automation.
 
-Currently working as an **AI Intern at Altimetrik**, where I work on LLM-powered applications, RAG pipelines, AI agents, evaluation, and enterprise AI solutions.
+Currently working as an **AI Engineer at Altimetrik**, where I work on LLM-powered applications, RAG pipelines, AI agents, evaluation, and enterprise AI solutions.
 
 ---
 
